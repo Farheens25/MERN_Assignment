@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register Account</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="index.css" />
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: Arial, sans-serif;
+        color-scheme: light;
+      }
+      .register-section {
+        background: #f4f7fc;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 30px 15px;
+      }
+      .register-section .login-card form {
+        background-color: transparent;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
+      .login-card .form-label {
+        color: #333;
+        font-weight: bold;
+        margin-bottom: 0;
+        display: block;
+      }
+
+      .login-card .form-control {
+        background-color: white;
+        color: #333;
+        border: 1px solid #ced4da;
+        padding: 10px 12px;
+      }
+
+      .form-field {
+        margin-bottom: 15px;
+      }
+
+      .login-card {
+        background-color: white;
+        padding: 30px 35px;
+        border-radius: 15px;
+        width: 450px;
+        max-width: 95%;
+        box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+      }
+      .login-card h2 {
+        text-align: center;
+        font-weight: bold;
+        color: #333;
+      }
+      .subtitle {
+        text-align: center;
+        color: gray;
+        margin-bottom: 20px;
+      }
+      .login-btn {
+        width: 100%;
+        padding: 10px;
+        background-color: #667eea;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+      }
+      .login-btn:hover {
+        background-color: #5a67d8;
+      }
+      .register {
+        text-align: center;
+        margin-top: 20px;
+        color: gray;
+      }
+
+      .register a {
+        color: #667eea;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      @media (max-width: 480px) {
+        .login-card {
+          padding: 25px 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <span class="logo-icon">S</span>
+        <div>
+          <h2>Sunbeam Infotech</h2>
+          <p>Empowering Careers Through Technology</p>
+        </div>
+      </div>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="course.html">Courses</a>
+        <a href="admission.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </header>
+    <section class="register-section">
+      <div class="login-card">
+        <h2>Create Account</h2>
+        <p class="subtitle">Register to get started</p>
+
+        <form>
+          <div class="form-field">
+            <label for="fullname" class="form-label">Full Name</label>
+            <input
+              type="text"
+              class="form-control"
+              id="fullname"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="email" class="form-label">Email Address</label>
+            <input
+              type="email"
+              class="form-control"
+              id="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="phone" class="form-label">Phone Number</label>
+            <input
+              type="tel"
+              class="form-control"
+              id="phone"
+              placeholder="Enter your phone number"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="password" class="form-label">Password</label>
+            <input
+              type="password"
+              id="password"
+              class="form-control"
+              placeholder="Create a password"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="confirmPassword" class="form-label"
+              >Confirm Password</label
+            >
+            <input
+              type="password"
+              id="confirmPassword"
+              class="form-control"
+              placeholder="Confirm your password"
+              required
+            />
+          </div>
+
+          <input type="submit" class="login-btn" value="Register" />
+        </form>
+
+        <div class="register">
+          Already have an account?
+          <a href="login.html">Login</a>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+      <h3>Sunbeam Infotech</h3>
+      <p>Address: Pune, Maharashtra, India</p>
+      <p>Email: siit@sunbeaminfo.com</p>
+      <p>Phone: +91 82828 29805</p>
+
+      <hr />
+
+      <p class="copyright">
+        &copy; 2026 Sunbeam Infotech. All rights reserved.
+      </p>
+    </footer>
+  </body>
+</html>
