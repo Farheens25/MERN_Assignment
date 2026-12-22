@@ -1,0 +1,143 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3edff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 450px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(80, 50, 150, 0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #17142e;
+    margin-bottom: 25px;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #7040d5;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 14px;
+}
+
+#addTask {
+    background: #713bd1;
+    color: white;
+}
+
+#addTask:hover {
+    background: #5425aa;
+}
+
+.task-count {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.task-count div {
+    flex: 1;
+    padding: 12px 8px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.total {
+    background: #e7efff;
+    color: #243d85;
+}
+
+.completed {
+    background: #e9f4e4;
+    color: #315d2c;
+}
+
+#taskList {
+    list-style: none;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px;
+    margin-bottom: 8px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+}
+
+#taskList li.done {
+    background: #e9f4e4;
+}
+
+.task-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.task-left input {
+    width: 16px;
+    height: 16px;
+    accent-color: #3867ed;
+    cursor: pointer;
+}
+
+.task-left span {
+    font-size: 14px;
+}
+
+.task-left span.completed-text {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.delete-btn {
+    background: #d94332;
+    color: white;
+    padding: 7px 10px;
+    font-size: 15px;
+}
+
+.delete-btn:hover {
+    background: #b52e21;
+}
